@@ -1,6 +1,7 @@
 {
     "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
     "python.testing.pytestEnabled": true,
+    "python.testing.cwd": "${workspaceFolder}/week1",
     "python.testing.pytestArgs": ["day1", "day2"],
     "terminal.integrated.env.windows": {
         "PYTHONUTF8": "1"

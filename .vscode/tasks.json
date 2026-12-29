@@ -1,28 +1,29 @@
 {
     "version": "2.0.0",
     "options": {
+        "cwd": "${workspaceFolder}/week1",
         "env": { "PYTHONUTF8": "1" }
     },
     "tasks": [
         {
             "label": "Day 2: count tokens",
             "type": "shell",
-            "command": ".venv/Scripts/python.exe -m day2.count_tokens"
+            "command": "../.venv/Scripts/python.exe -m day2.count_tokens"
         },
         {
             "label": "Day 2: compare spellings",
             "type": "shell",
-            "command": ".venv/Scripts/python.exe -m day2.compare_spellings"
+            "command": "../.venv/Scripts/python.exe -m day2.compare_spellings"
         },
         {
             "label": "Day 2: next words",
             "type": "shell",
-            "command": ".venv/Scripts/python.exe -m day2.next_words"
+            "command": "../.venv/Scripts/python.exe -m day2.next_words"
         },
         {
             "label": "Day 2: daily tokens",
             "type": "shell",
-            "command": ".venv/Scripts/python.exe -m day2.daily_tokens"
+            "command": "../.venv/Scripts/python.exe -m day2.daily_tokens"
         },
         {
             "label": "Day 2: run all",

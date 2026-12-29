@@ -5,7 +5,10 @@ __pycache__/
 .env
 
 # Keep private datasets out of GitHub
-data/raw/*
-!data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
+week1/day1/data/raw/*
+!week1/day1/data/raw/.gitkeep
+week1/day1/data/processed/*
+!week1/day1/data/processed/.gitkeep
+
+# Old data folder from before the week1 layout
+/data/
