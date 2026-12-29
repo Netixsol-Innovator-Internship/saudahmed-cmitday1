@@ -64,4 +64,4 @@ The instructions and reply are my assumptions, and chat history is not included.
 **Limits:** 20 sentences is a small test, and Qwen2-0.5B is a very small model.
 
 ## How to run
-In VS Code, choose **Terminal > Run Task > Day 2: run all**. To test: `python -m pytest day2 -v`.
+In VS Code, choose **Terminal > Run Task > Day 2: run all**. To test, run `python -m pytest day2 -v` from the `week1` folder.
