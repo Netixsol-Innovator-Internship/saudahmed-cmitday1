@@ -52,7 +52,7 @@ Results:
 - Cleaned dataset: 93 rows × 7 columns
 - Invalid dates: 0
 - Blank messages marked missing: 0
-- Output saved successfully to `data/processed/clean.csv`.
+- Output saved successfully to `day1/data/processed/clean.csv`.
 
 ## 8. Pending Items
 - Kaggle GPU setup and screenshot evidence.
