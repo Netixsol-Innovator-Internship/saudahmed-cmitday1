@@ -1,0 +1,13 @@
+﻿meaning,spelling,gpt4o_tokens,gpt4o_pieces,qwen2_tokens,qwen2_pieces
+safe,mehfooz,3,meh | fo | oz,4,m | eh | foo | z
+safe,mahfooz,3,mah | fo | oz,3,mah | foo | z
+safe,mehfuz,3,me | hf | uz,4,m | eh | f | uz
+information,maloomat,3,mal | oom | at,3,mal | oom | at
+information,malumat,2,mal | umat,2,mal | umat
+information,maloomaat,3,mal | oom | aat,3,mal | oom | aat
+need,zaroorat,3,zar | oor | at,3,zar | oor | at
+need,zarurat,2,zar | urat,2,zar | urat
+need,zarorat,2,zar | orat,3,zar | or | at
+want,chahiye,3,ch | ahi | ye,3,ch | ahi | ye
+want,chahye,3,ch | ah | ye,3,ch | ah | ye
+want,chaiye,2,chai | ye,2,chai | ye

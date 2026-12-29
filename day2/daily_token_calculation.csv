@@ -1,0 +1,7 @@
+﻿model,form,instruction_tokens,avg_message_tokens,reply_tokens,messages_only_per_day,input_per_day,output_per_day,total_per_day,usd_per_month
+gpt4o,english,63,8.5,30,1700,14300,6000,20300,0.17
+gpt4o,roman_urdu,63,14.4,48,2880,15480,9600,25080,0.24
+gpt4o,urdu,63,16.4,44,3280,15880,8800,24680,0.23
+qwen2,english,63,8.5,30,1700,14300,6000,20300,
+qwen2,roman_urdu,63,15.6,53,3120,15720,10600,26320,
+qwen2,urdu,63,33.0,91,6600,19200,18200,37400,

@@ -1,0 +1,61 @@
+﻿set,id,form,text,characters,gpt4o_tokens,qwen2_tokens
+sample,1,english,Never share your password with anyone.,38,7,7
+sample,1,roman_urdu,Apna password kabhi kisi ko mat batayein.,41,12,13
+sample,1,urdu,اپنا پاس ورڈ کبھی کسی کو مت بتائیں۔,35,12,23
+sample,2,english,This email looks like a scam.,29,7,7
+sample,2,roman_urdu,Yeh email dhoka lagti hai.,26,9,9
+sample,2,urdu,یہ ای میل دھوکا لگتی ہے۔,24,10,20
+sample,3,english,The robot can understand human speech.,38,7,7
+sample,3,roman_urdu,Robot insani guftagu samajh sakta hai.,38,13,13
+sample,3,urdu,روبوٹ انسانی گفتگو سمجھ سکتا ہے۔,32,9,22
+sample,4,english,My computer has become very slow.,33,7,7
+sample,4,roman_urdu,Mera computer bohat slow ho gaya hai.,37,10,11
+sample,4,urdu,میرا کمپیوٹر بہت سلو ہو گیا ہے۔,31,12,26
+sample,5,english,Artificial intelligence is changing the world.,46,7,8
+sample,5,roman_urdu,Masnooi zehanat duniya ko badal rahi hai.,41,14,17
+sample,5,urdu,مصنوعی ذہانت دنیا کو بدل رہی ہے۔,32,11,22
+sample,6,english,Hackers attacked the bank last night.,37,8,8
+sample,6,roman_urdu,Hackers ne kal raat bank par hamla kiya.,40,13,13
+sample,6,urdu,ہیکرز نے کل رات بینک پر حملہ کیا۔,33,13,22
+sample,7,english,Save your work before closing the program.,42,8,8
+sample,7,roman_urdu,Program band karne se pehle apna kaam save karein.,50,15,17
+sample,7,urdu,پروگرام بند کرنے سے پہلے اپنا کام سیو کریں۔,43,13,28
+sample,8,english,The model needs more data to learn.,35,8,8
+sample,8,roman_urdu,Model ko seekhne ke liye mazeed data chahiye.,45,14,15
+sample,8,urdu,ماڈل کو سیکھنے کے لیے مزید ڈیٹا چاہیے۔,38,14,31
+sample,9,english,The internet is not working today.,34,7,7
+sample,9,roman_urdu,Aaj internet nahi chal raha.,28,7,10
+sample,9,urdu,آج انٹرنیٹ نہیں چل رہا۔,23,10,18
+sample,10,english,There is one small mistake in this code.,40,9,9
+sample,10,roman_urdu,Is code mein aik choti si ghalti hai.,37,12,13
+sample,10,urdu,اس کوڈ میں ایک چھوٹی سی غلطی ہے۔,32,13,25
+business,1,english,My laptop has a virus. Can you remove it?,41,11,11
+business,1,roman_urdu,Mere laptop mein virus hai. Kya aap isay nikal sakte hain?,58,19,20
+business,1,urdu,میرے لیپ ٹاپ میں وائرس ہے۔ کیا آپ اسے نکال سکتے ہیں؟,52,18,40
+business,2,english,How much does a website security test cost?,43,9,9
+business,2,roman_urdu,Website ke security test ki qeemat kitni hai?,45,12,12
+business,2,urdu,ویب سائٹ کے سیکیورٹی ٹیسٹ کی قیمت کتنی ہے؟,42,18,32
+business,3,english,My Facebook account has been hacked.,36,7,7
+business,3,roman_urdu,Mera Facebook account hack ho gaya hai.,39,9,10
+business,3,urdu,میرا فیس بک اکاؤنٹ ہیک ہو گیا ہے۔,33,14,29
+business,4,english,Can you recover my deleted files?,33,7,7
+business,4,roman_urdu,Kya aap meri delete ki hui files wapas la sakte hain?,53,16,19
+business,4,urdu,کیا آپ میری ڈیلیٹ کی ہوئی فائلیں واپس لا سکتے ہیں؟,50,17,38
+business,5,english,Which antivirus is best for a small office?,43,9,9
+business,5,roman_urdu,Chote office ke liye kaun sa antivirus behtareen hai?,53,16,16
+business,5,urdu,چھوٹے آفس کے لیے کون سا اینٹی وائرس بہترین ہے؟,46,15,31
+business,6,english,Please install a firewall on our network.,41,8,8
+business,6,roman_urdu,Baraye meharbani hamare network par firewall laga dein.,55,14,15
+business,6,urdu,براہ مہربانی ہمارے نیٹ ورک پر فائر وال لگا دیں۔,47,16,29
+business,7,english,Do you train staff to spot fake emails?,39,9,9
+business,7,roman_urdu,Kya aap staff ko jaali emails pehchanne ki training dete hain?,62,18,20
+business,7,urdu,کیا آپ اسٹاف کو جعلی ای میلز پہچاننے کی ٹریننگ دیتے ہیں؟,56,23,43
+business,8,english,How long will the laptop repair take?,37,8,8
+business,8,roman_urdu,Laptop theek hone mein kitna waqt lagega?,41,11,14
+business,8,urdu,لیپ ٹاپ ٹھیک ہونے میں کتنا وقت لگے گا؟,38,15,29
+business,9,english,We need a daily backup of our data.,35,9,9
+business,9,roman_urdu,Humein apne data ka rozana backup chahiye.,42,14,14
+business,9,urdu,ہمیں اپنے ڈیٹا کا روزانہ بیک اپ چاہیے۔,38,13,31
+business,10,english,Is your support team available on Sunday?,41,8,8
+business,10,roman_urdu,Kya aap ki support team itwar ko dastiyab hai?,46,15,16
+business,10,urdu,کیا آپ کی سپورٹ ٹیم اتوار کو دستیاب ہے؟,39,15,28

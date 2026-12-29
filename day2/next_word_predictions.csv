@@ -1,0 +1,16 @@
+﻿form,prompt,rank,next_word,first_token,probability_percent
+english,"To keep your account safe, use a strong",1,password,' password',57.6
+english,"To keep your account safe, use a strong",2,and,' and',10.01
+english,"To keep your account safe, use a strong",3,security,' security',1.2
+english,"To keep your account safe, use a strong",4,combination,' combination',0.6
+english,"To keep your account safe, use a strong",5,passcode,' pass',0.47
+roman_urdu,Apna password kisi ko,1,chahiye,' ch',5.74
+roman_urdu,Apna password kisi ko,2,samajhne,' sam',4.2
+roman_urdu,Apna password kisi ko,3,kaise,' k',2.89
+roman_urdu,Apna password kisi ko,4,toh,' to',2.39
+roman_urdu,Apna password kisi ko,5,apna,' ap',2.11
+urdu,اپنا پاس ورڈ کسی کو,1,اپنا,' ا',10.15
+urdu,اپنا پاس ورڈ کسی کو,2,میلیون,' م',6.16
+urdu,اپنا پاس ورڈ کسی کو,3,کوچکی,' ک',4.8
+urdu,اپنا پاس ورڈ کسی کو,4,بیشتر,' ب',4.8
+urdu,اپنا پاس ورڈ کسی کو,5,پیش,' پ',4.51
