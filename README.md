@@ -4,13 +4,15 @@ Week 1 AI Engineering Practice
 ```
 week1/
 ├── day1/   Data cleaning and environment setup (report: day1.md)
-└── day2/   How an LLM reads text (report: day2.md)
+├── day2/   How an LLM reads text (report: day2.md)
+└── day3/   Running open source models (notebook: day3_models.ipynb)
 ```
 
 | Day | Topic | Report |
 |---|---|---|
 | 1 | Data cleaning and environment setup | [day1.md](week1/day1/day1.md) |
 | 2 | Tokens and next-word prediction | [day2.md](week1/day2/day2.md) |
+| 3 | Running open source models | [day3_models.ipynb](week1/day3/day3_models.ipynb) |
 
 ## Setup
 ```powershell
