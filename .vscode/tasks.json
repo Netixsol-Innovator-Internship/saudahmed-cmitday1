@@ -6,6 +6,16 @@
     },
     "tasks": [
         {
+            "label": "Week 1: run all tests",
+            "type": "shell",
+            "command": "../.venv/Scripts/python.exe -m pytest day1 day2 -v"
+        },
+        {
+            "label": "Day 1: clean the dataset",
+            "type": "shell",
+            "command": "../.venv/Scripts/python.exe -m day1.run_cleaning"
+        },
+        {
             "label": "Day 2: count tokens",
             "type": "shell",
             "command": "../.venv/Scripts/python.exe -m day2.count_tokens"
@@ -35,6 +45,16 @@
                 "Day 2: daily tokens"
             ],
             "problemMatcher": []
+        },
+        {
+            "label": "Day 3: show the planted fault",
+            "type": "shell",
+            "command": "../.venv/Scripts/python.exe -m day3.planted_fault broken"
+        },
+        {
+            "label": "Day 3: show the fix",
+            "type": "shell",
+            "command": "../.venv/Scripts/python.exe -m day3.planted_fault fixed"
         }
     ]
 }
