@@ -1,14 +1,17 @@
+# Python environment and cache files
 .venv/
 __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
+
+# Passwords and API keys
 .env
 
-# Keep private datasets out of GitHub
-week1/day1/data/raw/*
-!week1/day1/data/raw/.gitkeep
-week1/day1/data/processed/*
-!week1/day1/data/processed/.gitkeep
+# Private datasets, for every week and day
+week*/day*/data/raw/*
+!week*/day*/data/raw/.gitkeep
+week*/day*/data/processed/*
+!week*/day*/data/processed/.gitkeep
 
 # Old data folder from before the week1 layout
 /data/
