@@ -1,12 +1,13 @@
 # AI Engineering Practice – Week 1
 
-Daily tasks from week 1: cleaning data, measuring how language models read text, and running two open source models on a GPU. Each day has its own folder with the code, the results and a report.
+Daily tasks from week 1: cleaning data, measuring how language models read text, running two open source models on a GPU, and scoring their answers by hand. Each day has its own folder with the code, the results and a report.
 
 | Day | Topic | Main result | Report |
 |---|---|---|---|
 | 1 | Data cleaning and environment setup | 93 rows cleaned with no invalid dates | [day1.md](week1/day1/day1.md) |
 | 2 | How an LLM reads text | Urdu needs up to 3.5 times as many tokens as English | [day2.md](week1/day2/day2.md) |
 | 3 | Running open source models | Qwen3.5-2B was 1.4 times faster, but Qwen3.5-4B gave better answers | [day3_models.ipynb](week1/day3/day3_models.ipynb) |
+| 4 | Finding model mistakes | Qwen3.5-4B scored 34 out of 40 and Qwen3.5-2B scored 18 | [day4.md](week1/day4/day4.md) |
 
 ## Results
 
@@ -37,6 +38,19 @@ Both models answered the same 10 business questions with the same settings on a 
 - The 4B model is the better choice for a small shop, at low temperature and with a person checking its answers.
 - Day 3 also has a [recovery log](week1/day3/recovery-log.md) and a [list of 10 prospect businesses](week1/day3/prospects.csv).
 
+### Day 4: Scoring 40 answers
+Both models answered 20 customer questions for a computer repair shop. Each answer was scored by hand from 0 to 2.
+
+| | Qwen3.5-2B | Qwen3.5-4B | Out of |
+|---|---|---|---|
+| English | 10 | 12 | 16 |
+| Roman Urdu | 5 | 10 | 12 |
+| Urdu | 3 | 12 | 12 |
+| **Total** | **18** | **34** | **40** |
+
+- See [the scoring rules and why each answer got its score](week1/day4/scoring-guide.md) and the [capstone draft](week1/day4/capstone-draft.md).
+- The [interview](week1/day4/interview-notes.md) is the question i asked from the owner of that business which is my colleague here.
+
 ## Folder guide
 
 ```
@@ -61,14 +75,25 @@ week1/
 │   ├── next_words.py            Predicts next words → next_word_predictions.csv
 │   ├── daily_tokens.py          Shop calculation    → daily_token_calculation.csv
 │   └── test_day2.py             Tests for the results
-└── day3/
-    ├── day3_models.ipynb        Notebook with all answers and observations
-    ├── answers_20.csv           10 questions answered by both models
-    ├── speed_memory.csv         Speed and memory table
-    ├── temperature_comparison.csv
-    ├── planted_fault.py         Shows a planted fault and its fix
-    ├── recovery-log.md          Problems met and how they were fixed
-    └── prospects.csv            10 businesses with contact details
+├── day3/
+│   ├── day3_models.ipynb        Notebook with all answers and observations
+│   ├── answers_20.csv           10 questions answered by both models
+│   ├── speed_memory.csv         Speed and memory table
+│   ├── temperature_comparison.csv
+│   ├── planted_fault.py         Shows a planted fault and its fix
+│   ├── recovery-log.md          Problems met and how they were fixed
+│   └── prospects.csv            10 businesses with contact details
+└── day4/
+    ├── day4.md                  Where AI was used and for what
+    ├── day4_questions.ipynb     Notebook that asks both models 20 questions
+    ├── questions_20.csv         The 20 questions
+    ├── answers_40.csv           The 40 answers
+    ├── score_sheet.xlsx         Scoring guide, scores, results and failures
+    ├── scoring-guide.md         Scoring rules and why each answer got its score
+    ├── introduction-messages.md Messages for three imaginary businesses
+    ├── interview-notes.md       Imaginary interview
+    ├── capstone-draft.md        Capstone notes
+    └── recovery-log.md          Problems met and how they were fixed
 ```
 
 ## Setup
@@ -103,7 +128,7 @@ In VS Code, you can run the same commands from **Terminal > Run Task**.
 **Before you run**
 - **Day 1** needs the dataset, which is private and not in this repo. Save it as `week1/day1/data/raw/sample.csv`.
 - **Day 2** needs the internet the first time. The next-word script downloads a model of about 1 GB.
-- **Day 3** needs a GPU for the notebook. Import it into [Kaggle](https://www.kaggle.com), choose the GPU T4 x2 accelerator, turn the internet on and select **Run All**.
+- **Days 3 and 4** need a GPU for their notebooks. Import one into [Kaggle](https://www.kaggle.com), choose the GPU T4 x2 accelerator, turn the internet on and select **Run All**.
 
 ## Tools
 Python, pandas, pytest, tiktoken, Hugging Face Transformers, PyTorch, Kaggle and VS Code.
