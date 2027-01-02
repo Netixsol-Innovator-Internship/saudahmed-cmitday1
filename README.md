@@ -8,6 +8,7 @@ Daily tasks from week 1: cleaning data, measuring how language models read text,
 | 2 | How an LLM reads text | Urdu needs up to 3.5 times as many tokens as English | [day2.md](week1/day2/day2.md) |
 | 3 | Running open source models | Qwen3.5-2B was 1.4 times faster, but Qwen3.5-4B gave better answers | [day3_models.ipynb](week1/day3/day3_models.ipynb) |
 | 4 | Finding model mistakes | Qwen3.5-4B scored 34 out of 40 and Qwen3.5-2B scored 18 | [day4.md](week1/day4/day4.md) |
+| 5 | Capstone: choosing between two models | I chose Qwen3.5-4B: better in all three languages, but slower | [Day 5 README](week1/Day5/README.md) |
 
 ## Results
 
@@ -51,6 +52,18 @@ Both models answered 20 customer questions for a computer repair shop. Each answ
 - See [the scoring rules and why each answer got its score](week1/day4/scoring-guide.md) and the [capstone draft](week1/day4/capstone-draft.md).
 - The [interview](week1/day4/interview-notes.md) is the question i asked from the owner of that business which is my colleague here.
 
+### Day 5: Capstone, which model to choose
+Both models answered the same 20 questions again in a fresh Kaggle session. All 40 answers matched the ones scored on Day 4, so the scores stayed the same.
+
+| | Qwen3.5-2B | Qwen3.5-4B |
+|---|---|---|
+| Total score (out of 40) | 18 | **34** |
+| Average answer time | **4.04 s** | 5.29 s |
+| Tokens per second | **21.0** | 16.3 |
+| Peak GPU memory | **4.47 GB** | 9.16 GB |
+
+- See [the recommendation with five failures](week1/Day5/recommendation.md), the [slides](week1/Day5/presentation.pptx) and the [feedback](week1/Day5/feedback.md).
+
 ## Folder guide
 
 ```
@@ -83,17 +96,29 @@ week1/
 │   ├── planted_fault.py         Shows a planted fault and its fix
 │   ├── recovery-log.md          Problems met and how they were fixed
 │   └── prospects.csv            10 businesses with contact details
-└── day4/
-    ├── day4.md                  Where AI was used and for what
-    ├── day4_questions.ipynb     Notebook that asks both models 20 questions
-    ├── questions_20.csv         The 20 questions
-    ├── answers_40.csv           The 40 answers
-    ├── score_sheet.xlsx         Scoring guide, scores, results and failures
-    ├── scoring-guide.md         Scoring rules and why each answer got its score
-    ├── introduction-messages.md Messages for three imaginary businesses
-    ├── interview-notes.md       Imaginary interview
-    ├── capstone-draft.md        Capstone notes
-    └── recovery-log.md          Problems met and how they were fixed
+├── day4/
+│   ├── day4.md                  Where AI was used and for what
+│   ├── day4_questions.ipynb     Notebook that asks both models 20 questions
+│   ├── questions_20.csv         The 20 questions
+│   ├── answers_40.csv           The 40 answers
+│   ├── score_sheet.xlsx         Scoring guide, scores, results and failures
+│   ├── scoring-guide.md         Scoring rules and why each answer got its score
+│   ├── introduction-messages.md Messages for three imaginary businesses
+│   ├── interview-notes.md       Imaginary interview
+│   ├── capstone-draft.md        Capstone notes
+│   └── recovery-log.md          Problems met and how they were fixed
+└── Day5/
+    ├── README.md                How to run the notebook, and the final result
+    ├── capstone_notebook.ipynb  Notebook with the 40 answers, speed and memory
+    ├── answers_40.csv           The 40 answers and their times
+    ├── speed_memory.csv         Speed and memory for each model
+    ├── score_sheet.xlsx         Scoring rules, 40 scores, reasons and failures
+    ├── comparison.py            Builds the table     → comparison_table.csv
+    ├── recommendation.md        Chosen model and five failures
+    ├── presentation.pptx        Slides for the 5-minute talk
+    ├── feedback.md              Feedback received from 2 interns
+    ├── day5.md                  Where AI was used and for what
+    └── screenshots/             Screenshots of the Kaggle run
 ```
 
 ## Setup
@@ -122,13 +147,14 @@ cd week1
 | Day 2: calculate daily tokens | `python -m day2.daily_tokens` |
 | Day 3: show the planted fault | `python -m day3.planted_fault broken` |
 | Day 3: show the fix | `python -m day3.planted_fault fixed` |
+| Day 5: build the comparison table | `python -m Day5.comparison` |
 
 In VS Code, you can run the same commands from **Terminal > Run Task**.
 
 **Before you run**
 - **Day 1** needs the dataset, which is private and not in this repo. Save it as `week1/day1/data/raw/sample.csv`.
 - **Day 2** needs the internet the first time. The next-word script downloads a model of about 1 GB.
-- **Days 3 and 4** need a GPU for their notebooks. Import one into [Kaggle](https://www.kaggle.com), choose the GPU T4 x2 accelerator, turn the internet on and select **Run All**.
+- **Days 3, 4 and 5** need a GPU for their notebooks. Import one into [Kaggle](https://www.kaggle.com), choose the GPU T4 x2 accelerator, turn the internet on and select **Run All**.
 
 ## Tools
 Python, pandas, pytest, tiktoken, Hugging Face Transformers, PyTorch, Kaggle and VS Code.
