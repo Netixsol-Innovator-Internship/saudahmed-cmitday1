@@ -8,7 +8,7 @@ Daily tasks from week 1: cleaning data, measuring how language models read text,
 | 2 | How an LLM reads text | Urdu needs up to 3.5 times as many tokens as English | [day2.md](week1/day2/day2.md) |
 | 3 | Running open source models | Qwen3.5-2B was 1.4 times faster, but Qwen3.5-4B gave better answers | [day3_models.ipynb](week1/day3/day3_models.ipynb) |
 | 4 | Finding model mistakes | Qwen3.5-4B scored 34 out of 40 and Qwen3.5-2B scored 18 | [day4.md](week1/day4/day4.md) |
-| 5 | Capstone: choosing between two models | I chose Qwen3.5-4B: better in all three languages, but slower | [Day 5 README](week1/Day5/README.md) |
+| 5 | Capstone: choosing between two models | I chose Qwen3.5-4B: better in all three languages, but slower | [Day 5 README](week1/day5/README.md) |
 
 ## Results
 
@@ -62,7 +62,7 @@ Both models answered the same 20 questions again in a fresh Kaggle session. All 
 | Tokens per second | **21.0** | 16.3 |
 | Peak GPU memory | **4.47 GB** | 9.16 GB |
 
-- See [the recommendation with five failures](week1/Day5/recommendation.md), the [slides](week1/Day5/presentation.pptx) and the [feedback](week1/Day5/feedback.md).
+- See [the recommendation with five failures](week1/day5/recommendation.md), the [slides](week1/day5/presentation.pptx) and the [feedback](week1/day5/feedback.md).
 
 ## Folder guide
 
@@ -107,7 +107,7 @@ week1/
 │   ├── interview-notes.md       Imaginary interview
 │   ├── capstone-draft.md        Capstone notes
 │   └── recovery-log.md          Problems met and how they were fixed
-└── Day5/
+└── day5/
     ├── README.md                How to run the notebook, and the final result
     ├── capstone_notebook.ipynb  Notebook with the 40 answers, speed and memory
     ├── answers_40.csv           The 40 answers and their times
@@ -147,7 +147,7 @@ cd week1
 | Day 2: calculate daily tokens | `python -m day2.daily_tokens` |
 | Day 3: show the planted fault | `python -m day3.planted_fault broken` |
 | Day 3: show the fix | `python -m day3.planted_fault fixed` |
-| Day 5: build the comparison table | `python -m Day5.comparison` |
+| Day 5: build the comparison table | `python -m day5.comparison` |
 
 In VS Code, you can run the same commands from **Terminal > Run Task**.
 

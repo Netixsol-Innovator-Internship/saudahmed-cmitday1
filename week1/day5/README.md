@@ -39,7 +39,7 @@ Bold shows the better result.
 To build the comparison table, run this in the `week1` folder:
 
 ```powershell
-python -m Day5.comparison
+python -m day5.comparison
 ```
 
 It stops and lists any answer that is different from the one I scored.
