@@ -1,0 +1,53 @@
+﻿model,id,question,temperature,run,answer,cut_off
+Qwen3.5-2B,3,"A customer says our repair took too long. Write a short, polite reply.",0.2,1,"Dear Customer, I sincerely apologize for the delay. We are currently reviewing the issue to ensure it is resolved efficiently. Please contact us again at [Phone Number] or visit our shop at [Address] to confirm the status. We value your patience and will ensure your device is repaired promptly.",False
+Qwen3.5-2B,3,"A customer says our repair took too long. Write a short, polite reply.",0.2,2,We sincerely apologize for the delay. We are reviewing the issue to ensure faster resolution for everyone. Please contact us again tomorrow for an updated timeline. We value your patience and will strive to meet your expectations.,False
+Qwen3.5-2B,3,"A customer says our repair took too long. Write a short, polite reply.",1.2,1,"Dear Customer, sincerely sorry for the prolonged wait. Your feedback is valuable; I've noted it. Please reach out when your device is ready. Apologies for any inconvenience caused.",False
+Qwen3.5-2B,3,"A customer says our repair took too long. Write a short, polite reply.",1.2,2,"We sincerely apologize for the inconvenience caused by the delay in resolving your issue. This is not our intention. A skilled technician is currently at your home, so an initial replacement part will come soon. Please contact our office again within 48 hours, and we will arrange your visit immediately. We appreciate your patience.",False
+Qwen3.5-2B,5,"Mera Facebook account hack ho gaya hai, ab main kya karun?",0.2,1,"Sabse pehle, Facebook account ko secure karne ke liye password aur login credentials change karein. Phir usi email ya phone number se login karein aur ""Security"" section mein ""Forgot Password"" select karein.
+
+Agar koi suspicious activity ho, toh ""Report"" button par click karein aur details share karein. Facebook support ko call karke help lein.",False
+Qwen3.5-2B,5,"Mera Facebook account hack ho gaya hai, ab main kya karun?",0.2,2,"Facebook account hack hone ka matlab hai ki koi log apna data chura rahe hain. Aap apna password aur email verify karne se bach sakte hain. Agar koi aapko contact kar raha hai, toh wo fraud hai. Aap usse block kar sakte hain.
+
+Agar aapko koi phishing link mila hai, toh usse click na karein. Aap apna password aur login details safe rakhein. Agar aapko koi phishing link mila hai, toh usse click na karein. Aap apna password aur login details safe rakhein.
+
+Agar aapko koi phishing link mila hai, toh usse click na karein. Aap apna password aur login details safe rakhein.",False
+Qwen3.5-2B,5,"Mera Facebook account hack ho gaya hai, ab main kya karun?",1.2,1,"Sabse pehle, Facebook account ka recovery try karein: login screen pe ""Forgot Password"" par click karein aur Gmail ya phone number dal dein. Phir Facebook ko password change karein taaki hacker wapas na aayein. Agar ye fail ho jaye, to Google Accounts recovery use karein. Koshish karein ki koi third party bharosa na karne ke saath access dein aur apna contact list update karke report shuru karein agar koi data leak ho bhi hai.",False
+Qwen3.5-2B,5,"Mera Facebook account hack ho gaya hai, ab main kya karun?",1.2,2,"Facebook hack hone par immediate action lene mein success ka khatra hai. Saamne aapki account login details ka password nikalna seekhna chahiye. Fir security alerts enable karke usi page se contact karne ko suggest kar sakta hoon.
+
+Please share login credentials or email ID if you have, I will help reset your password immediately. Contact me now, or go to Facebook help to file a fraud report with police. Please reply fast to secure your account data now.",False
+Qwen3.5-2B,8,مضبوط پاس ورڈ کیسے بنایا جاتا ہے؟,0.2,1,"مضبوط پاس ورڈ بنانے کے لیے، پہلے آپ کو 8-12 کاراکٹرز کا انتخاب کرنا ہوگا۔ اس میں بڑے انگلیوں کی نشانات، اعداد و شمار، اور خاص الفاظ شامل ہوتے ہیں۔ مثال کے طور پر ""K9#mL2$pQ7@xR""۔ یہ پاس ورڈ صرف ایک بار استعمال کرنے کے بعد تبدیل کرنا چاہیے تاکہ لوگ اسے جانتے نہ ہوں۔",False
+Qwen3.5-2B,8,مضبوط پاس ورڈ کیسے بنایا جاتا ہے؟,0.2,2,مضبوط پاس ورڈ بنانے کے لیے، پہلے آپ کو اپنے ڈیٹا کو محفوظ رکھنا چاہیے۔ پھر، ایک مضبوط پاس ورڈ بنائیں جس میں 8 سے 16 کاراکٹرز ہوں، بڑی اور چھوٹی حروف، اعداد اور اعداد کے درمیان فاصلے شامل کریں۔ اس کے بعد، اسے کسی بھی ایپ یا فون میں محفوظ کریں۔,False
+Qwen3.5-2B,8,مضبوط پاس ورڈ کیسے بنایا جاتا ہے؟,1.2,1,"مضبوط پاس ورڈ بنانے کے لیے ان پریٹ (UPC) اور کینڈیک اسٹک (CAS) کا استعمال کریں (پھیلیا ہے، پھر کسٹڈیم میں ڈسٹ کٹ ہو). اسی پر 20+ سال کی فیس یا مفت سگنل کا استعمال کر کے پھر 9-90+ دن تک چلائ کر پھر ڈسٹ کٹ کریں۔ آخری مرحلہ میں ہدایات میں 25 نمبر کا کوڈ چھوڑیں اور یہ ""Master Key"" سے استعمال کریں۔",False
+Qwen3.5-2B,8,مضبوط پاس ورڈ کیسے بنایا جاتا ہے؟,1.2,2,"مضبوط پاس ورڈ بنانے کے لیے کیری (Key) اور لیکٹ (Lock) لگائیں، اسٹارٹ سگنل دبائیں اور ""Pass Code"" میں اپنی پسندیدہ لائن یا نمبر لکھیں۔ یہ کارڈ آپ کو کیری پر جاتا رہتا ہے اور اس میں سب سے اہم معلومات محفوظ ہیں، انہوں سے محفوظ کریں۔",False
+Qwen3.5-4B,3,"A customer says our repair took too long. Write a short, polite reply.",0.2,1,We sincerely apologize for the delay. Our team prioritized your device to ensure a thorough and secure repair. We understand your patience is valued. Please rest assured your device is now fully functional. We appreciate your trust in our shop and hope you enjoy the improved performance.,False
+Qwen3.5-4B,3,"A customer says our repair took too long. Write a short, polite reply.",0.2,2,We sincerely apologize for the delay. Our team faced some unexpected technical challenges to ensure your device is repaired perfectly and securely. We have expedited your repair and it is now ready for pickup. Thank you for your patience and understanding.,False
+Qwen3.5-4B,3,"A customer says our repair took too long. Write a short, polite reply.",1.2,1,"Walaikum Assalam,
+
+I apologize for the delayed service. Our team encountered some unforeseen technical hurdles during the complex repair, which extended the timeline. We prioritize quality work over speed to ensure your computer remains virus-free and functions perfectly.
+
+We truly appreciate your patience and will expedite all future tasks.",False
+Qwen3.5-4B,3,"A customer says our repair took too long. Write a short, polite reply.",1.2,2,"We sincerely apologize for the delay in your device repair. Your priority is our customer satisfaction, so we took extra time to ensure your device was handled professionally and safely by our experts. We are currently preparing it for immediate pickup. Thank you for your patience, and we hope you enjoy your device again.",False
+Qwen3.5-4B,5,"Mera Facebook account hack ho gaya hai, ab main kya karun?",0.2,1,"Darrna nahi, yeh aasan hai. Sab se pehle apna password change karein aur ""Two-Factor Authentication"" (2FA) on karein. Agar login options na mil rahein, toh Facebook support page par ticket bhejein. Agar koi dikhane wala hai, toh unse puch kar unka number block karein. Main aapki madad kar sakta hoon technical steps samjhane mein.",False
+Qwen3.5-4B,5,"Mera Facebook account hack ho gaya hai, ab main kya karun?",0.2,2,"Darrna nahi, hum aapki madad kar sakte hain. Sabse pehle apna password change karein aur ""Two-Factor Authentication"" (2FA) on karein. Agar account purana hai, toh hum aapke liye recovery options set kar sakte hain. Kya aapke paas phone ya email hai jisse aap login kar sakein? Batayein taake hum aapko behtar guide kar sakein.",False
+Qwen3.5-4B,5,"Mera Facebook account hack ho gaya hai, ab main kya karun?",1.2,1,"Woh dar par na padhen. Meri shop mein hum foran account recover karte hain. Sab pehle login details check karein. Agar nahi hai, toh hum 10 rupaye charge kar ke unko 30 seconds mein hackers ke paas se utarakar wapis aapas mein de dete hain. Agar koi virus laga hai toh hum wahan saaf karenge. Dono case mein humari madad lenge, yekhi ke paise wapis milenge. Aaj hi aayein.",False
+Qwen3.5-4B,5,"Mera Facebook account hack ho gaya hai, ab main kya karun?",1.2,2,"Darwazay, hum seedha aap ka phone aur account protect karte hain.
+
+Sab se pehle, password nikal kar change karein aur Google Authenticator ya Two-Factor Authentication zarur lagayein. Agar kisi ne OTP diya hai to uska saboot nikal lein.
+
+Hum wapis aap ke ghar aakar phone ka analysis kar ke account bacha sakte hain aur future attacks se bacha sakte hain. Kab aur kis cheez mein madad chahiye?",False
+Qwen3.5-4B,8,مضبوط پاس ورڈ کیسے بنایا جاتا ہے؟,0.2,1,"پاس ورڈ مضبوط بنانے کے لیے انگریزی حروف، اعداد اور خاص علامتوں (جیسے @, #) کا استعمال کریں۔ اسے چھوٹا رکھیں اور اسے یاد رکھنے کے لیے کوئی خاص جگہ یا پینڈا استعمال نہ کریں۔ ہر بار پاس ورڈ تبدیل کرنے کی عادت ڈالیں تاکہ آپ کا اکاؤنٹ محفوظ رہے۔",False
+Qwen3.5-4B,8,مضبوط پاس ورڈ کیسے بنایا جاتا ہے؟,0.2,2,"مضبوط پاس ورڈ بنانے کے لیے:
+1. کم از کم 12 کارکٹرز استعمال کریں۔
+2. حروف، اعداد اور خاص علامتوں (جیسے !, @, #) کا امتزاج کریں۔
+3. کسی عام الفاظ یا ذاتی معلومات (جیسے نام یا تاریخ) سے بچیں۔
+4. پاس ورڈ کو منظم کریں (مثلاً: G@ndhi2024#)۔
+5. پاس ورڈ مینجر استعمال کریں تاکہ یاد رکھنا آسان ہو۔",False
+Qwen3.5-4B,8,مضبوط پاس ورڈ کیسے بنایا جاتا ہے؟,1.2,1,ہسٹرائی میں کسی کمپیوٹر کی پریٹ (HDD) کو کٹنے سے اس میں ڈیٹا پاک ہو جاتا ہے اور وہ کسی بھی مضبوط پاس ورڈ کو بھی نہیں یاد رکھیں۔ بہتر ہے کہ اچھے پاس ورڈ بنائیں اور انہیں سگنچر کریں۔ اگر کسی کی پریٹ تباہ ہو چکی ہے تو ڈیٹا کو بچانا ناممکن ہے۔,False
+Qwen3.5-4B,8,مضبوط پاس ورڈ کیسے بنایا جاتا ہے؟,1.2,2,"مضبوت پاس ورڈ بنانے کے لیے:
+1. لچکدار چارٹر اور انگل کے استعمال کریں۔
+2. کم از کم 12 اٹھائے ہوں۔
+3. عدد، سرے اور چھوڑیں کا مجموعہ شامل کریں۔
+4. کوئی ایک بول کو دوبارہ نہ لکھیں۔
+5. منشیات اور دیگر ویسٹس میں سے بھاگے۔
+
+مثال: `x#7kL9!mPz`",False
