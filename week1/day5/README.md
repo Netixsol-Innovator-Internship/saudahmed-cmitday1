@@ -67,6 +67,7 @@ It stops and lists any answer that is different from the one I scored.
 | [Non cutoff questions](screenshots/Non%20cutoff%20questions.png) | 40 answers saved, none cut off |
 | [Answer comparison](screenshots/answer%20comparison.png) | Both answers side by side |
 | [Comparison](screenshots/Comparison.png) | Speed and memory |
+| [Hamza feedback](screenshots/Hamza%20feedback.png) | Hamza's feedback to me, and my feedback to Hamza |
 
 ## Limits
 - One person scored the answers, so someone else might score a few differently.
