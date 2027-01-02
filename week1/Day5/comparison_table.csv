@@ -1,0 +1,8 @@
+measure,Qwen3.5-2B,Qwen3.5-4B
+Total score (out of 40),18.0,34.0
+"Average score, English (out of 2)",1.25,1.5
+"Average score, Roman Urdu (out of 2)",0.83,1.67
+"Average score, Urdu (out of 2)",0.5,2.0
+Average answer time (s),4.04,5.29
+Tokens per second,21.0,16.3
+Peak GPU memory (GB),4.47,9.16
